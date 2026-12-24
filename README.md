@@ -1,21 +1,16 @@
 # Ertuğrul Tuğ
 
-Game developer and software engineer in Kocaeli, Türkiye. I build games in C# along with the engine code, backends and tools behind them.
+Game developer and software engineer in Kocaeli, Türkiye. I build games in Unreal Engine and C++, along with the backends and tools behind them.
 
-[Website](https://ertugrul-tug.github.io) · [LinkedIn](https://linkedin.com/in/ertugrul-tug) · [YouTube](https://youtube.com/@kaptanqedy) · [Twitch](https://twitch.tv/kaptanqedy) · [Instagram](https://instagram.com/ertugrul_tug) · [Email](mailto:ertugrultug54@gmail.com)
+[Portfolio](https://ertugrul-tug.github.io) · [LinkedIn](https://linkedin.com/in/ertugrul-tug) · [YouTube](https://youtube.com/@kaptanqedy) · [Twitch](https://twitch.tv/kaptanqedy) · [Instagram](https://instagram.com/ertugrul_tug) · [Email](mailto:ertugrultug54@gmail.com)
 
 ## Now building: Q.E.D.Y.
 
-<p>
-  <a href="https://ertugrul-tug.github.io"><img src="https://raw.githubusercontent.com/ertugrul-tug/ertugrul-tug.github.io/main/assets/images/qedy/2026-08/combat-loop.gif" alt="Q.E.D.Y. gameplay: top-down boss fight against the Iron Overseer" width="49%"></a>
-  <a href="https://ertugrul-tug.github.io"><img src="https://raw.githubusercontent.com/ertugrul-tug/ertugrul-tug.github.io/main/assets/images/qedy/2026-08/flight-loop.gif" alt="Q.E.D.Y. gameplay: third-person 3D space flight in orbit" width="49%"></a>
-</p>
+**Quarantine Expedition Dispatch Yttrium** is a co-op space survival and automation game for one to four players. Earth's first warp test goes wrong: an unknown force drags your ship into a distant star system and tears it apart, and the crew comes down on an alien planet in escape pods.
 
-**Qaos Expeditions & Dispatch: Yttrotantalite** is a sci-fi roguelike about bringing a dead mothership back online. You fly between sector ships in 3D, raid them in 2D twin-stick combat, and feed what you bring home into a working factory. Before each run you set the risk level yourself.
+From there you survive, build a base, automate production, design your own ships from modular parts, and look for a way home.
 
-It runs on .NET 8 and Raylib-cs, without an off-the-shelf game engine. Projectiles, enemies and particles live in fixed-size struct pools to avoid garbage collection during play, and the trailers are rendered from real gameplay by the game's own export tool.
-
-**[See the game and watch the trailer →](https://ertugrul-tug.github.io)**
+I'm developing it in Unreal Engine 5.9 and C++. The repository is private while the game is in development.
 
 ## Other projects
 
@@ -29,8 +24,8 @@ It runs on .NET 8 and Raylib-cs, without an off-the-shelf game engine. Projectil
 
 | Area | What I use |
 | :-- | :-- |
-| **Languages** | C#, C++, Python, JavaScript |
-| **Games** | .NET, Raylib, Unity |
+| **Languages** | C++, C#, Python, JavaScript |
+| **Games** | Unreal Engine, Unity, Raylib, .NET |
 | **Web and data** | Node.js, AngularJS, Electron, MySQL, SQL Server, Apache |
 | **AI and vision** | PyTorch, TensorFlow, OpenCV, NumPy |
 | **Tools and hardware** | Git, Docker, Jira, Qt, Arduino, Raspberry Pi |
