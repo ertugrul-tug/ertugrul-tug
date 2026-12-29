@@ -4,20 +4,20 @@ Full-stack developer in Kocaeli, Türkiye. At work I build ERP software for ship
 
 [Portfolio](https://ertugrul-tug.github.io) · [CV](https://ertugrul-tug.github.io/cv.html?lang=en) · [LinkedIn](https://linkedin.com/in/ertugrul-tug) · [YouTube](https://youtube.com/@kaptanqedy) · [Twitch](https://twitch.tv/kaptanqedy) · [Kick](https://kick.com/kaptanqedy) · [Instagram](https://instagram.com/ertugrul_tug) · [Email](mailto:ertugrultug54@gmail.com)
 
-## Now building: Q.E.D.Y.
+## Now building: Anchored by the Warden
 
 <p>
-  <a href="https://ertugrul-tug.github.io/#qedy"><img src="https://ertugrul-tug.github.io/assets/portfolio/oyun/dretnot.webp" alt="Q.E.D.Y. development build: a 252-metre dreadnought flying over grassland" width="49%"></a>
-  <a href="https://ertugrul-tug.github.io/#qedy"><img src="https://ertugrul-tug.github.io/assets/portfolio/oyun/tersane.webp" alt="Q.E.D.Y. development build: the shipyard editor, where players assemble ships from modular parts" width="49%"></a>
+  <a href="https://ertugrul-tug.github.io/#qedy"><img src="https://ertugrul-tug.github.io/assets/portfolio/oyun/dretnot.webp" alt="Anchored by the Warden development build: a 252-metre dreadnought flying over grassland" width="49%"></a>
+  <a href="https://ertugrul-tug.github.io/#qedy"><img src="https://ertugrul-tug.github.io/assets/portfolio/oyun/tersane.webp" alt="Anchored by the Warden development build: the shipyard editor, where players assemble ships from modular parts" width="49%"></a>
 </p>
 
-**Quarantine Expedition Dispatch Yttrium** is a co-op space survival and automation game for one to four players. Earth's first warp test goes wrong: an unknown force drags your ship into a distant star system and tears it apart, and the crew comes down on an alien planet in escape pods.
+**Anchored by the Warden** (formerly Q.E.D.Y.) is a co-op space survival and automation game for one to four players. Earth's first warp test goes wrong: an unknown force drags your ship into a distant star system and tears it apart, and the crew comes down on an alien planet in escape pods.
 
 From there you survive, build a base, automate production, design your own ships from modular parts, and look for a way home.
 
 I'm developing it in Unreal Engine 5.9 and C++. The repository is private while the game is in development.
 
-**[See more screenshots →](https://ertugrul-tug.github.io/#qedy)**
+**[See more screenshots →](https://ertugrul-tug.github.io/?lang=en#qedy)** · **[Version history →](https://ertugrul-tug.github.io/oyun.html?lang=en)**
 
 ## Other projects
 
